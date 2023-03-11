@@ -1,4 +1,4 @@
-# Afterlife Architects Wiki About Afterlife 1996 Game Remake
+# Afterlife Architects Wiki
 
 ## Table of Contents
 
