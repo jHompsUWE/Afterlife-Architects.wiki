@@ -1,7 +1,7 @@
 # Afterlife Architects Wiki About Afterlife 1996 Game Remake
 
 - [Audio System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Audio-System)
-- [Advisor System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Audio-System)
+- [Advisor System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Advisor-System)
 - [Building System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Building-System)
 - [Camera](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Camera)
 - [Data Manager](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Data-Manager)
