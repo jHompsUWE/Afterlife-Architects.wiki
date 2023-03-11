@@ -2,11 +2,7 @@
 
 ## Table of Contents
 
-- Thing  1
-- Thing  2
-- Thing  3
-- Thing  4
-- Thing  5
+- System
 
 ## Systems
 - [Audio System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Audio-System)
