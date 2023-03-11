@@ -1,6 +1,6 @@
 # Afterlife Architects Wiki
 
-## Table of Contents
+### Table of Contents
 
 - [System](https://github.com/jHompsUWE/Afterlife-Architects/wiki#systems)
 
