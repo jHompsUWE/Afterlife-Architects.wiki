@@ -2,7 +2,7 @@
 
 - Building System
 
-[Audio System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Audio-System)
+- [Audio System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Audio-System)
 - Advisor System
 - User Interface
 - FSM
