@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-- System
+- [System](https://github.com/jHompsUWE/Afterlife-Architects/wiki#systems)
 
 ## Systems
 - [Audio System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Audio-System)
