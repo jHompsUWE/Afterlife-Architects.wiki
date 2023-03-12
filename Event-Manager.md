@@ -1,5 +1,3 @@
-# Event Manager
-
 ### Event Manager
 
 Event docs here
