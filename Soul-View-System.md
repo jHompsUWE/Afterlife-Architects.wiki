@@ -1,5 +1,3 @@
-# Soul View System
-
 ### Soul View
 
 Soul docs here
