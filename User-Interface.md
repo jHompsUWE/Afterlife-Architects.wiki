@@ -1,5 +1,3 @@
-# User Interface
-
 ### UI
 
 UI docs here
