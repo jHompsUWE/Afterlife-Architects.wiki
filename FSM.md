@@ -1,5 +1,3 @@
-# FSM
-
 ### Finite State Machine
 
 FSM docs here
