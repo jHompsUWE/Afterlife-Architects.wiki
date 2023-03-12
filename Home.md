@@ -6,6 +6,8 @@ Included within this wiki is the documentation and demonstration of system used 
 ### Table of Contents
 
 - [System](https://github.com/jHompsUWE/Afterlife-Architects/wiki#systems)
+- [Section 2](https://github.com/jHompsUWE/Afterlife-Architects/wiki#section_2)
+- [Sectoin 3](https://github.com/jHompsUWE/Afterlife-Architects/wiki#section_3)
 
 ## Systems
 - [Audio System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Audio-System)
@@ -21,3 +23,11 @@ Included within this wiki is the documentation and demonstration of system used 
 - [User Interface](https://github.com/jHompsUWE/Afterlife-Architects/wiki/User-Interface)
 - [Vibes System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Vibes-System)
 - [World Generation](https://github.com/jHompsUWE/Afterlife-Architects/wiki/World-Generation)
+
+## Section 2
+
+Section 2 paragraphs here.
+
+## Section 3
+
+Section 2 paragraphs here.
