@@ -6,8 +6,8 @@ Included within this wiki is the documentation and demonstration of system used 
 ### Table of Contents
 
 - [System](https://github.com/jHompsUWE/Afterlife-Architects/wiki#systems)
-- [Section 2](https://github.com/jHompsUWE/Afterlife-Architects/wiki#section_2)
-- [Sectoin 3](https://github.com/jHompsUWE/Afterlife-Architects/wiki#section_3)
+- [Section 2](https://github.com/jHompsUWE/Afterlife-Architects/wiki#section-2)
+- [Sectoin 3](https://github.com/jHompsUWE/Afterlife-Architects/wiki#section-3)
 
 ## Systems
 - [Audio System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Audio-System)
