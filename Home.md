@@ -16,6 +16,7 @@ Included within this wiki is the documentation and demonstration of system used 
 - [Economy](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Economy)
 - [Event Manager](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Event-Manager)
 - [FSM](https://github.com/jHompsUWE/Afterlife-Architects/wiki/FSM)
+- [Reincarnation System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Reincarnation-System)
 - [Soul View System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Soul-View-System)
 - [User Interface](https://github.com/jHompsUWE/Afterlife-Architects/wiki/User-Interface)
 - [Vibes System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Vibes-System)
