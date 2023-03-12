@@ -19,3 +19,4 @@ Included within this wiki is the documentation and demonstration of system used 
 - [Soul View System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Soul-View-System)
 - [User Interface](https://github.com/jHompsUWE/Afterlife-Architects/wiki/User-Interface)
 - [Vibes System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Vibes-System)
+- [World Generation](https://github.com/jHompsUWE/Afterlife-Architects/wiki/World-Generation)
