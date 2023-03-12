@@ -1,5 +1,3 @@
-# Economy
-
 ### Economy System
 
 Econ docs here
