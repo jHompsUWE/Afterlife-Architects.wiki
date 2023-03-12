@@ -1,5 +1,3 @@
-# Audio System
-
 ### Audio Manager
 
 Manager doc
