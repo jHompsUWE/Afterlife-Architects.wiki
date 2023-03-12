@@ -1,5 +1,3 @@
-# Advisor System
-
 ### Dialogue System
 
 Dialogue docs
