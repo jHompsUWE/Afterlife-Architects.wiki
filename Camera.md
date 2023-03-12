@@ -1,5 +1,3 @@
-# Camera
-
 ### Camera System
 
 Camera docs here
