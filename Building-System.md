@@ -1,5 +1,3 @@
-# Building System
-
 ### Building System
 
 Building docs
