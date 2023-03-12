@@ -13,6 +13,7 @@ Included within this wiki is the documentation and demonstration of system used 
 - [Building System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Building-System)
 - [Camera](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Camera)
 - [Data Manager](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Data-Manager)
+- [Economy](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Economy)
 - [Event Manager](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Event-Manager)
 - [FSM](https://github.com/jHompsUWE/Afterlife-Architects/wiki/FSM)
 - [Soul View System](https://github.com/jHompsUWE/Afterlife-Architects/wiki/Soul-View-System)
