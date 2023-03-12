@@ -1,10 +1,23 @@
-### Audio Manager
+### Audio Manager - Created by Oscar Wilkinson
 
-Manager doc
+The audio manager was created to have only one instance of a class present in order for audio to be passed into the audio engine supplied within Scarle. It generates an audio engine when initialised and passes the reference of it whenever a sound is generated within the class. A sound can be started anywhere within the code by using the event system and calling the filename of the required WAV file (WAV files are the only sound files that Scarle can handle with).
 
-### Sound Class
+Once any sound was finished playing it would remove the sound instance from the list of current sounds. If the sound that finished was associated with music, then it would instead go to the next music in the queue. However, if it reaches the end of the queue it would instead shuffle the music queue to a random order as shown below.
+    
+    void AudioManager::ShuffleMusic()
+    {
+        int temp_index = music_index_array[6];
+        do {
+            unsigned seed = std::chrono::system_clock::now().time_since_epoch().count();
+            shuffle(music_index_array.begin(), music_index_array.end(), std::default_random_engine(seed));
+        } while (music_index_array[0] == temp_index);
+    }
 
-Sound docs
+It would shuffle the music array, and would make sure it would not replay the same song at the beginning.
+
+### Sound Class - Created by Sebastion LLewellyn
+
+Sound docs FROM SEB
 
 [<== Back to Wiki Home](https://github.com/jHompsUWE/Afterlife-Architects/wiki)
 ***
