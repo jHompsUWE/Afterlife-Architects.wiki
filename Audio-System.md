@@ -15,10 +15,10 @@ Once any sound was finished playing it would remove the sound instance from the 
 
 It would shuffle the music array, and would make sure it would not replay the same song at the beginning.
 
-### Sound Class - Created by Sebastion LLewellyn
+### Sound Class - Created by Sebastien LLewellyn
 
 Sound docs FROM SEB
 
 [<== Back to Wiki Home](https://github.com/jHompsUWE/Afterlife-Architects/wiki)
 ***
-Worked on by Oscar Wilkinson and Sebastian LLeywellyn.
+Worked on by Oscar Wilkinson and Sebastien LLeywellyn.
