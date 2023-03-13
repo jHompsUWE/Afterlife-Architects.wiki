@@ -3,5 +3,5 @@ Made by Afterlife Architects
 - Elvin Nicholson
 - Simone Farinelli
 - Scott Knapp
-- Sebastian Llewellyn
+- Sebastien Llewellyn
 - Awse Noori
