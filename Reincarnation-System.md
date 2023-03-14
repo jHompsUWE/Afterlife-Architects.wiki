@@ -1,8 +1,10 @@
 ### Reincarnation
 
 Docs here
-
-
+This system was build.
+This system using different elements from other systems such as the pathfinding which takes the souls from the station to the portals in the planes. 
+There has been a function created to create a max capacity for how many souls can be in the station at once.
+There is also a function to check how many souls passed through the portal in each plane.
 [<== Back to Wiki Home](https://github.com/jHompsUWE/Afterlife-Architects/wiki)
 ***
 Worked on by Sebastien Llewellyn
