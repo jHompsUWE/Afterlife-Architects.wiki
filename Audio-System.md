@@ -32,6 +32,7 @@ Sound::Sound(AudioEngine* _audEngine, std::string _filename)
 		m_sfx->Play(m_volume, m_pitch, m_pan);
 	}
 }
+
 protected:
 	std::unique_ptr<DirectX::SoundEffect> m_sfx = nullptr;
 
