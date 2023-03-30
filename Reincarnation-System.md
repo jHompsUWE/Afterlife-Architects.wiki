@@ -2,16 +2,15 @@
 
 Docs here
 
-This system was build.
+This system was build to allow souls to be reincarnated back to the planet.
 
-The system has been split into 2 different sections with 2 files being created. This is the karma station and karma anchor. 
+The 2 files created called karma station and karma anchor. These files will use the population manager to increase the zone capacity for the karma stations and increasing the zone population in the karma station.
+This system will also use the structure sprite file.
+The system also uses the zone type file.
 
-The karma station is something that can be placed in the game and will have 2 different versions for each zone. The karma anchor is randomly generated in the game is created.
+The karma anchor will use a tick function that will update every few seconds instead of every frame.
 
-The first file is the karma station that will be used to allow souls to pass through it to the karma anchor that will allow them to be reincarnated.
-
-The next file that was created is the karma anchor. This is where the souls be reincarnated from after coming through the station.
-
+There are 2 different karma stations that can be placed and they will have different capacities for the number of souls that they can hold at one time. Once the structure is destroyed, the capacity of those stations will reset to 0.
 [<== Back to Wiki Home](https://github.com/jHompsUWE/Afterlife-Architects/wiki)
 ***
 Worked on by Sebastien Llewellyn
