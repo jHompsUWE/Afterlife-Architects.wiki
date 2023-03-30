@@ -4,13 +4,13 @@ Docs here
 
 This system was build.
 
-This system using different elements from other systems such as the pathfinding which takes the souls from the station to the portals in the planes. This will be used between a placed karma station and a karma anchor/ portal which is randomly generated when the game loads. 
+The system has been split into 2 different sections with 2 files being created. This is the karma station and karma anchor. 
 
-There has been a function created to create a max capacity for how many souls can be in the station at once.
+The karma station is something that can be placed in the game and will have 2 different versions for each zone. The karma anchor is randomly generated in the game is created.
 
-There is also a function to check how many souls passed through the portal in each plane. A random number of souls will pass through the portal from the station. 
+The first file is the karma station that will be used to allow souls to pass through it to the karma anchor that will allow them to be reincarnated.
 
-There are 3 different karma stations that cost different amounts. The more expensive ones will be able to hold the biggest capacity of souls that it can hold at one time.
+The next file that was created is the karma anchor. This is where the souls be reincarnated from after coming through the station.
 
 [<== Back to Wiki Home](https://github.com/jHompsUWE/Afterlife-Architects/wiki)
 ***
