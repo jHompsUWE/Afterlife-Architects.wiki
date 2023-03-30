@@ -18,7 +18,6 @@ It would shuffle the music array, and would make sure it would not replay the sa
 ### Sound Class - Created by Sebastien LLewellyn
 The reason the sound class was created is for the game to be able to play the sounds from the sounds folder. The file will check the name of the sound file and check if it is a wav. Finally, the sound will then use the audio engine that scarle provide to play the sound with the set volume, pitch and pan. This can be changed in the class or manually.
 
-
 Sound::Sound(AudioEngine* _audEngine, std::string _filename)
 {
 	std::wstring_convert<std::codecvt_utf8<wchar_t>> converter;
@@ -33,7 +32,6 @@ Sound::Sound(AudioEngine* _audEngine, std::string _filename)
 		m_sfx->Play(m_volume, m_pitch, m_pan);
 	}
 }
-
 protected:
 	std::unique_ptr<DirectX::SoundEffect> m_sfx = nullptr;
 
